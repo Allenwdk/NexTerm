@@ -20,6 +20,29 @@ After **every** code modification or fix, in order:
 
 > **Important:** If `/init` removes this automation section afterward, re-add it. The section lives between "Project Overview" and "Commands".
 
+## Commit Message Convention
+
+All commit messages must follow the format `type: 中文描述` (English type prefix with colon, then Chinese description). This ensures consistent, searchable git history.
+
+### Type Prefixes
+
+| Type | Usage | Example |
+|------|-------|---------|
+| `feat:` | New feature | `feat: 添加虚拟键盘栏功能` |
+| `fix:` | Bug fix | `fix: 修复了主题切换不生效的问题` |
+| `refactor:` | Code refactoring (no feature change) | `refactor: 将项目重命名为 NexTerm` |
+| `docs:` | Documentation only | `docs: 更新 README.md 中文说明` |
+| `style:` | Code style (formatting, missing semicolons, etc.) | `style: 修复了缩进和空格问题` |
+| `chore:` | Build process, dependencies, asset changes | `chore: 更新 .gitignore 忽略规则` |
+
+### Rules
+
+- Always use lowercase English for the type prefix (`feat`, `fix`, `refactor`, etc.)
+- Always follow with a colon and space (`: `)
+- Use clear, concise Chinese for the description
+- Use present tense / general form (not past tense) — describe what the commit *does*, not what it *did*
+- Reference specific changes when relevant
+
 ## Commands
 
 ```bash
