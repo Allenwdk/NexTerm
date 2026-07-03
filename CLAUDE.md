@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-**Nexterm** is a Flutter terminal emulator app for Android (`com.allenwdk.nexterm`). It renders a VT100-compatible terminal via the `xterm` package and spawns a POSIX shell process (`sh`/`bash`) as the backend. Features include session management (create, rename, pin, delete), Material 3 theming (Dracula dark / Termux green), virtual keyboard bar (ESC, TAB, CLS, INT, backspace), and font size adjustment.
+**NexTerm** is a Flutter terminal emulator app for Android (`com.allenwdk.nex_term`). It renders a VT100-compatible terminal via the `xterm` package and spawns a POSIX shell process (`sh`/`bash`) as the backend. Features include session management (create, rename, pin, delete), Material 3 theming (Dracula dark / Termux green), virtual keyboard bar (ESC, TAB, CLS, INT, backspace), and font size adjustment.
 
 ## Automation Rules
 
@@ -53,7 +53,7 @@ lib/
 │
 ├── core/
 │   ├── config/common.dart     # AppConstants — shell paths, font bounds, color arrays (Dracula/Termux/Nord), preferred font families
-│   ├── config/theme.dart      # NextermTheme — Material 3 ColorScheme presets (draculaDark, draculaLight, termux), TerminalFontConfig, ColorSchemeType enum
+│   ├── config/theme.dart      # NexTheme — Material 3 ColorScheme presets (draculaDark, draculaLight, termux), TerminalFontConfig, ColorSchemeType enum
 │   └── config/terminal_config.dart  # TerminalConfig model — shell path/args, fontSize, lineHeight, boldIsBright, colorScheme; toJson/fromJson/copyWith
 │
 ├── features/
@@ -70,7 +70,7 @@ lib/
 ### Key Patterns
 
 - **State management**: No BLoC/Riverpod — all state lives in `NextermApp` (`app.dart`) as StatefulWidget `setState`. Children trigger callbacks to push state up.
-- **Persistence**: `SharedPreferences` + JSON encoding for sessions list and global settings (theme key, font size, line height). Keys are prefixed with `nexterm_`.
+- **Persistence**: `SharedPreferences` + JSON encoding for sessions list and global settings (theme key, font size, line height). Keys are prefixed with `nex_term_`.
 - **Terminal backend**: Spawns `/system/bin/sh` or `/system/bin/bash` via `Process.start()`. Pipes stdout/stderr → `_terminal.write()`, pipes user input (`onOutput`) → process stdin.
 - **Theming**: `NextermApp` holds `_currentTheme` string, maps to a `ColorScheme.dark` in `_selectColorScheme()`. Two palettes: Dracula dark (purple) and Termux green.
 - **Session lifecycle**: Create → add to list → save → push `TerminalPage` route → session persists across app restart via SharedPreferences.

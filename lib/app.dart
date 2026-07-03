@@ -5,7 +5,7 @@ import 'features/sessions/models/terminal_session.dart';
 import 'features/terminal/pages/terminal_page.dart';
 import 'screens/home_screen.dart';
 
-/// Nexterm App 根组件 - 管理全局状态并提供导航
+/// NexTerm App 根组件 - 管理全局状态并提供导航
 class NextermApp extends StatefulWidget {
   const NextermApp({super.key});
 
@@ -29,9 +29,9 @@ class _NextermAppState extends State<NextermApp> {
     try {
       final prefs = await SharedPreferences.getInstance();
       setState(() {
-        _currentTheme = prefs.getString('nexterm_theme') ?? 'dracula_dark';
-        _fontSize = prefs.getDouble('nexterm_font_size') ?? 16;
-        final sessionId = prefs.getString('nexterm_session_id');
+        _currentTheme = prefs.getString('nex_term_theme') ?? 'dracula_dark';
+        _fontSize = prefs.getDouble('nex_term_font_size') ?? 16;
+        final sessionId = prefs.getString('nex_term_session_id');
         if (sessionId != null) {
           // NOTE: We don't have full session loading here yet, 
           // just use the ID as a flag to open terminal directly.
@@ -58,10 +58,10 @@ class _NextermAppState extends State<NextermApp> {
         if (theme != null) _currentTheme = theme;
         if (fontSize != null) _fontSize = fontSize;
       });
-      if (theme != null) prefs.setString('nexterm_theme', theme);
-      if (fontSize != null) prefs.setDouble('nexterm_font_size', fontSize);
+      if (theme != null) prefs.setString('nex_term_theme', theme);
+      if (fontSize != null) prefs.setDouble('nex_term_font_size', fontSize);
       if (sessionId != null) {
-        prefs.setString('nexterm_session_id', sessionId);
+        prefs.setString('nex_term_session_id', sessionId);
         // Rebuild to open the session immediately
         _loadSettings();
       }
@@ -137,7 +137,7 @@ class _NextermAppState extends State<NextermApp> {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Nexterm',
+      title: 'NexTerm',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         colorScheme: currentColorScheme,

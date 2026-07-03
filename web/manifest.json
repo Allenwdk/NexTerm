@@ -1,6 +1,6 @@
 {
-    "name": "nexterm",
-    "short_name": "nexterm",
+    "name": "NexTerm",
+    "short_name": "nex_term",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

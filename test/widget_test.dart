@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:nexterm/app.dart';
+import 'package:nex_term/app.dart';
 
 void main() {
-  testWidgets('Nexterm app launches', (WidgetTester tester) async {
+  testWidgets('NexTerm app launches', (WidgetTester tester) async {
     await tester.pumpWidget(const NextermApp());
     await tester.pump();
 

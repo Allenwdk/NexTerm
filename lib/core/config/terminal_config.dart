@@ -14,7 +14,7 @@ class TerminalConfig {
   
   TerminalConfig({
     this.id = 0,
-    this.shellPath = '/data/data/com.allenwdk.nexterm/files/usr/bin/zsh',
+    this.shellPath = '/data/data/com.allenwdk.nex_term/files/usr/bin/zsh',
     this.shellArgs = const ['-l'],
     this.fontSize = 16.0,
     this.lineHeight = 1.3,

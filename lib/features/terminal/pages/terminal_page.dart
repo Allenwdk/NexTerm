@@ -49,14 +49,14 @@ class _TerminalPageState extends State<TerminalPage> with WidgetsBindingObserver
     // Write an empty .profile so /bin/sh doesn't emit "Permission denied".
     final profileFile = File('${dir.path}/.profile');
     if (!await profileFile.exists()) {
-      await profileFile.writeAsString('# Empty .profile for Nexterm\n');
+      await profileFile.writeAsString('# Empty .profile for NexTerm\n');
     }
 
     // Write a minimal .bashrc to suppress bash warnings and set sane defaults.
     final bashrcFile = File('${dir.path}/.bashrc');
     if (!await bashrcFile.exists()) {
       await bashrcFile.writeAsString('''
-# Minimal .bashrc for Nexterm terminal
+# Minimal .bashrc for NexTerm terminal
 set +o histexpand   # disable ! history expansion (broken without tty)
 alias ll='ls -l'
 alias la='ls -A'

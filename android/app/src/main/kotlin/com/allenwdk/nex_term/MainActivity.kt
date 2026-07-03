@@ -1,4 +1,4 @@
-package com.allenwdk.nexterm
+package com.allenwdk.nex_term
 
 import io.flutter.embedding.android.FlutterActivity
 

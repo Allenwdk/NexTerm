@@ -2,11 +2,11 @@
 class AppConstants {
   AppConstants._();
 
-  static const appName = 'Nexterm';
-  static const packageName = 'com.allenwdk.nexterm';
-  
+  static const appName = 'NexTerm';
+  static const packageName = 'com.allenwdk.nex_term';
+
   // Shell 默认使用 zsh
-  static const defaultShellPath = '/data/data/com.allenwdk.nexterm/files/usr/bin/zsh';
+  static const defaultShellPath = '/data/data/com.allenwdk.nex_term/files/usr/bin/zsh';
   static const defaultZshArgs = ['-l'];
   
   // 默认终端配置

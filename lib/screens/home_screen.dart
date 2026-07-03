@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:nexterm/features/sessions/session_store.dart';
-import 'package:nexterm/features/sessions/models/terminal_session.dart';
-import 'package:nexterm/features/terminal/pages/terminal_page.dart';
+import 'package:nex_term/features/sessions/session_store.dart';
+import 'package:nex_term/features/sessions/models/terminal_session.dart';
+import 'package:nex_term/features/terminal/pages/terminal_page.dart';
 import 'dart:math';
 
 /// 首页 - 会话列表（支持创建/选择）
@@ -34,7 +34,7 @@ class _HomeScreenState extends State<HomeScreen> {
  Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Nexterm'),
+        title: const Text('NexTerm'),
         actions: [
           IconButton(
             icon: const Icon(Icons.settings),
@@ -64,7 +64,7 @@ class _HomeScreenState extends State<HomeScreen> {
           Icon(Icons.terminal, size: 80, color: Theme.of(context).colorScheme.primary),
           const SizedBox(height: 24),
           Text(
-            'Welcome to Nexterm',
+            'Welcome to NexTerm',
             style: Theme.of(context).textTheme.headlineSmall,
           ),
           const SizedBox(height: 8),
@@ -228,7 +228,7 @@ class _HomeScreenState extends State<HomeScreen> {
         children: [
           ListTile(
             leading: const Icon(Icons.info_outline),
-            title: const Text('About Nexterm'),
+            title: const Text('About NexTerm'),
             subtitle: const Text('v1.0.0 • Terminal Emulator for Android'),
             onTap: () => _showAboutDialog(),
           ),
@@ -271,7 +271,7 @@ class _HomeScreenState extends State<HomeScreen> {
       context: context,
       builder: (context) => AlertDialog(
         icon: const Icon(Icons.terminal, size: 48),
-        title: const Text('Nexterm'),
+        title: const Text('NexTerm'),
         content: const Column(
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.start,

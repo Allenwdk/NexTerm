@@ -9,11 +9,11 @@ import 'models/terminal_session.dart';
 class SessionStore {
   SessionStore._();
 
-  static const _sessionsKey = 'nexterm_sessions_v2';
-  static const _currentSessionIdKey = 'nexterm_current_session_id';
-  static const _globalFontKey = 'nexterm_global_font_size';
-  static const _globalThemeKey = 'nexterm_global_theme';
-  static const _globalLineHeightKey = 'nexterm_global_line_height';
+  static const _sessionsKey = 'nex_term_sessions_v2';
+  static const _currentSessionIdKey = 'nex_term_current_session_id';
+  static const _globalFontKey = 'nex_term_global_font_size';
+  static const _globalThemeKey = 'nex_term_global_theme';
+  static const _globalLineHeightKey = 'nex_term_global_line_height';
 
   /// 获取所有会话（按 pin -> updatedAt 排序）
   static Future<List<TerminalSession>> getSessions() async {

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 
-/// Nexterm 统一 Material You (MD3) 主题配置
-class NextermTheme {
-  NextermTheme._();
+/// NexTerm 统一 Material You (MD3) 主题配置
+class NexTheme {
+  NexTheme._();
 
   // --- 字体方案 ---
   static const fontFallback = [
